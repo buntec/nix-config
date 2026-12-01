@@ -3,6 +3,7 @@
 
   imports = [
     ./btmux/btmux.nix
+    ./castle/castle.nix
     ./fish/fish.nix
     ./git/git.nix
     ./neovim/neovim.nix

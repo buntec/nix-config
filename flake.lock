@@ -7,16 +7,36 @@
         ]
       },
       "locked": {
-        "lastModified": 1795800718,
-        "narHash": "sha256-2y3oJrZWDbsn7p8D/bGhcNJnLQ7V+8iWjI6pmWh2hFc=",
+        "lastModified": 1796118021,
+        "narHash": "sha256-BWmzEOBKMhGJJLoBqb1XwSPtpomzDlAzAVMfea/C/1w=",
         "owner": "buntec",
         "repo": "btmux",
-        "rev": "71d8c730110807cd6c0a00160fe30a0270d25eda",
+        "rev": "93cc7732e3d70eb50de6f20418c68fa520bf9fd0",
         "type": "github"
       },
       "original": {
         "owner": "buntec",
         "repo": "btmux",
+        "type": "github"
+      }
+    },
+    "castle": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796120486,
+        "narHash": "sha256-/M9yqyeW5mu9QjWZIGeREHtbP6OHIIMWhh5X4QPG5VA=",
+        "owner": "buntec",
+        "repo": "castle",
+        "rev": "3e2ded329e9ae02dab864cbb2513ce8615535713",
+        "type": "github"
+      },
+      "original": {
+        "owner": "buntec",
+        "repo": "castle",
         "type": "github"
       }
     },
@@ -199,6 +219,7 @@
     "root": {
       "inputs": {
         "btmux": "btmux",
+        "castle": "castle",
         "darwin": "darwin",
         "disko": "disko",
         "home-manager": "home-manager",
@@ -217,11 +238,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795800595,
-        "narHash": "sha256-G68Be2n7T+zPna0rz9DYoGdXG/WrDE6Mttg12jGxtas=",
+        "lastModified": 1795973677,
+        "narHash": "sha256-a5X5DO7Z3j4Lt+LqfdVO/jtmVd6Ufe3M/e3bFTmhHtQ=",
         "owner": "buntec",
         "repo": "stereo",
-        "rev": "6907fac1c8b3a02d16738691d9632f85c4c05b3d",
+        "rev": "a73ae026c794a85cceccf3e84453d5224fbe218d",
         "type": "github"
       },
       "original": {

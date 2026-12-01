@@ -34,6 +34,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    castle = {
+      url = "github:buntec/castle";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
   outputs =
