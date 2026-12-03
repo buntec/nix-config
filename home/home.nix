@@ -148,6 +148,7 @@
         xh # faster httpie in rust
       ];
       misc-tools = with pkgs; [
+        actionlint # static checker for GitHub Actions workflow files
         amber # search & replace - https://github.com/dalance/amber
         ast-grep # https://github.com/ast-grep/ast-grep
         atool # archive tool - https://www.nongnu.org/atool/
