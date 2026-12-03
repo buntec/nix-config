@@ -20,6 +20,11 @@
         vim = true;
         virtual-text = true;
       };
+      # Fetch missing flake inputs without asking.
+      language-server.nil = {
+        command = "nil";
+        config.nil.nix.flake.autoArchive = true;
+      };
     };
   };
 }

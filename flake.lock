@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796118021,
-        "narHash": "sha256-BWmzEOBKMhGJJLoBqb1XwSPtpomzDlAzAVMfea/C/1w=",
+        "lastModified": 1796289545,
+        "narHash": "sha256-Rn8M4tioUCsz1OLw41KKWyZ88/5zUWKdB4O5x+y9DI8=",
         "owner": "buntec",
         "repo": "btmux",
-        "rev": "93cc7732e3d70eb50de6f20418c68fa520bf9fd0",
+        "rev": "6852b044db0c2433efc6bc24c337a31d74b2a2ab",
         "type": "github"
       },
       "original": {
@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796120486,
-        "narHash": "sha256-/M9yqyeW5mu9QjWZIGeREHtbP6OHIIMWhh5X4QPG5VA=",
+        "lastModified": 1796227476,
+        "narHash": "sha256-6yUtvAIWglVDakGXo0sJwsoP1qKC+7AGbljAlUh14Gk=",
         "owner": "buntec",
         "repo": "castle",
-        "rev": "3e2ded329e9ae02dab864cbb2513ce8615535713",
+        "rev": "c39e6fee087e1bcf9a8b1606299dd57ceb11fecb",
         "type": "github"
       },
       "original": {
@@ -238,11 +238,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795973677,
-        "narHash": "sha256-a5X5DO7Z3j4Lt+LqfdVO/jtmVd6Ufe3M/e3bFTmhHtQ=",
+        "lastModified": 1796292397,
+        "narHash": "sha256-I6QvJ8TK8lugujHaDhOfb+9/wE8aQgQbUzAuBF5awIU=",
         "owner": "buntec",
         "repo": "stereo",
-        "rev": "a73ae026c794a85cceccf3e84453d5224fbe218d",
+        "rev": "54199a4427886f19f50e190bf3023440eefe61ac",
         "type": "github"
       },
       "original": {

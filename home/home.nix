@@ -131,9 +131,9 @@
         zig
       ];
       git-tools = with pkgs; [
-        gh
-        git-gone
-        # gitui
+        gh # github cli
+        gitea-cli # gitea cli
+        glab # gitlab cli
         tig
       ];
       json-tools = with pkgs; [
