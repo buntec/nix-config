@@ -11,10 +11,8 @@ let
 in
 {
   xdg.configFile."homebrew/Brewfile".text = ''
-    cask "keepassxc"
     cask "localsend"
     cask "multipass"
-    cask "syncthing-app"
     cask "tailscale-app"
     cask "utm"
     cask "visual-studio-code"
