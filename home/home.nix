@@ -2,7 +2,7 @@
 {
 
   imports = [
-    ./btmux/btmux.nix
+    ./oodi/oodi.nix
     ./castle/castle.nix
     ./fish/fish.nix
     ./git/git.nix

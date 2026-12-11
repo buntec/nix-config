@@ -1,31 +1,10 @@
 {
   "nodes": {
-    "btmux": {
-      "inputs": {
-        "bun2nix": "bun2nix",
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796377659,
-        "narHash": "sha256-2qigFkFGsQz8SPvs+cqimQ0DOuAV/RsbvpctFI2zx9s=",
-        "owner": "buntec",
-        "repo": "btmux",
-        "rev": "7765c24985b29c93dc1ca100a0e5783ef50eed74",
-        "type": "github"
-      },
-      "original": {
-        "owner": "buntec",
-        "repo": "btmux",
-        "type": "github"
-      }
-    },
     "bun2nix": {
       "inputs": {
         "flake-parts": "flake-parts",
         "nixpkgs": [
-          "btmux",
+          "oodi",
           "nixpkgs"
         ],
         "systems": "systems",
@@ -53,11 +32,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796376173,
-        "narHash": "sha256-ua/88R6ouph4U7jTmRb8iIDikCzeE9qvYjJFZHls6H0=",
+        "lastModified": 1796824390,
+        "narHash": "sha256-nQQuTtMzKtS+iLWODwG/ecTdq1qzUG1NQfekL/yQzjM=",
         "owner": "buntec",
         "repo": "castle",
-        "rev": "21c234148b68b41dcbd75eba0d3bbf242f6836ac",
+        "rev": "b380cb5d576840af295323d812e1336ee430a161",
         "type": "github"
       },
       "original": {
@@ -125,7 +104,7 @@
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": [
-          "btmux",
+          "oodi",
           "bun2nix",
           "nixpkgs"
         ]
@@ -264,9 +243,29 @@
         "type": "github"
       }
     },
+    "oodi": {
+      "inputs": {
+        "bun2nix": "bun2nix",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796974447,
+        "narHash": "sha256-hPfgF5JjIXxWwYBn+gn/XhBVPFu8tSHzUQHU8zbOLTw=",
+        "owner": "oodi-dev",
+        "repo": "oodi",
+        "rev": "d86f7e3e7e4fd7214b55abb31a2268c255d2bddf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oodi-dev",
+        "repo": "oodi",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
-        "btmux": "btmux",
         "castle": "castle",
         "darwin": "darwin",
         "disko": "disko",
@@ -275,6 +274,7 @@
         "nixos-wsl": "nixos-wsl",
         "nixpkgs": "nixpkgs_3",
         "nixpkgs-nixos-unstable": "nixpkgs-nixos-unstable",
+        "oodi": "oodi",
         "stereo": "stereo",
         "treefmt-nix": "treefmt-nix_2"
       }
@@ -317,7 +317,7 @@
     "treefmt-nix": {
       "inputs": {
         "nixpkgs": [
-          "btmux",
+          "oodi",
           "bun2nix",
           "nixpkgs"
         ]

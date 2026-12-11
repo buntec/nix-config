@@ -26,22 +26,22 @@
 
     functions = {
 
-      # Inside a btmux pane, open files in btmux's editor instead of plain nvim.
+      # Inside an oodi pane, open files in oodi's editor instead of plain nvim.
       vi = {
         body = ''
-          if set -q BTMUX_PANE_ID
-              btmux open-editor --kind nvim $argv
+          if set -q OODI_PANE_ID
+              oodi open-editor --kind nvim $argv
           else
               nvim $argv
           end
         '';
       };
 
-      # Inside a btmux pane, open files in btmux's VS Code editor instead of plain code.
+      # Inside an oodi pane, open files in oodi's VS Code editor instead of plain code.
       code = {
         body = ''
-          if set -q BTMUX_PANE_ID
-              btmux open-editor --kind vscode $argv
+          if set -q OODI_PANE_ID
+              oodi open-editor --kind vscode $argv
           else
               command code $argv
           end
@@ -51,7 +51,7 @@
     };
 
     shellAliases = {
-      e = "btmux open-editor";
+      e = "oodi open-editor";
 
       gs = "git status";
       gd = "git diff";

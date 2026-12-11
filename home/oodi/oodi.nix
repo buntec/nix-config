@@ -5,12 +5,12 @@
   ...
 }:
 {
-  imports = [ inputs.btmux.homeManagerModules.default ];
+  imports = [ inputs.oodi.homeManagerModules.default ];
 
-  programs.btmux = {
+  programs.oodi = {
     enable = true;
-    # Built from the locked btmux commit rather than the latest release.
-    package = inputs.btmux.packages.${pkgs.stdenv.hostPlatform.system}.source;
+    # Built from the locked oodi commit rather than the latest release.
+    package = inputs.oodi.packages.${pkgs.stdenv.hostPlatform.system}.source;
     service.enable = true;
     service.tailscale = true;
     desktop.enable = lib.mkDefault true;

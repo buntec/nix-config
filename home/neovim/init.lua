@@ -24,17 +24,17 @@ global_opt.clipboard = "unnamedplus"
 global_opt.timeout = true
 global_opt.timeoutlen = 500 -- deafult is 1000
 
-if vim.g.btmux then
-  -- btmux's built-in Neovim animates each scroll; single-line steps keep it smooth
+if vim.g.oodi then
+  -- oodi's built-in Neovim animates each scroll; single-line steps keep it smooth
   global_opt.mousescroll = "ver:1,hor:6"
   vim.o.winblend = 20 -- floats: hover, diagnostics, plugin windows
   vim.o.pumblend = 20 -- completion menu and its docs
 end
 
--- Native completion; btmux's built-in Neovim draws the menus itself
+-- Native completion; oodi's built-in Neovim draws the menus itself
 global_opt.autocomplete = true
 opt.complete = { "o", ".^5", "w^5", "b^5", "u^5" }
--- "popup" makes LSP completion resolve docs (a float, or beside btmux's menu)
+-- "popup" makes LSP completion resolve docs (a float, or beside oodi's menu)
 global_opt.completeopt = { "menuone", "noselect", "fuzzy", "popup" }
 global_opt.wildmode = "noselect:lastused,full"
 global_opt.wildoptions = "pum"

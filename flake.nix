@@ -24,8 +24,8 @@
     treefmt-nix.url = "github:numtide/treefmt-nix";
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
 
-    btmux = {
-      url = "github:buntec/btmux";
+    oodi = {
+      url = "github:oodi-dev/oodi";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
