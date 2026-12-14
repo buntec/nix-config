@@ -1,5 +1,9 @@
 # Daily `castle backup` (restic) on macOS: to the remote repo, and also to the
-# SSD repo when that drive is mounted. The remote repo's URL and secrets come
+# SSD repo when that drive is mounted. It backs up the default store and every
+# other castle store in ~/.local/share/castle; those snapshots are also tagged
+# with the store's directory name. As the repo holds several stores, restore
+# with `castle restore --snapshot ID`, after checking the snapshot's path in
+# `restic snapshots --tag castle`. The remote repo's URL and secrets come
 # from the login Keychain (service `castle-backup`, accounts
 # RESTIC_REPOSITORY, RESTIC_PASSWORD, AWS_ACCESS_KEY_ID,
 # AWS_SECRET_ACCESS_KEY), so nothing about it is in this public repo. Logs go to
@@ -38,17 +42,45 @@ let
         echo "$ssd not mounted, skipping it"
       fi
 
+      # The default store, plus every other castle store beside it (hidden
+      # ones too), each tagged with its directory name so restic can list it
+      # on its own. Every run names its store with --store, so CASTLE_STORE or
+      # the config file can't make the job back up another store in its place.
+      base="${config.home.homeDirectory}/.local/share/castle"
+      stores=("$base/store")
+      shopt -s dotglob nullglob
+      for marker in "$base"/*/castle-store.json; do
+        dir="$(dirname "$marker")"
+        if [ "$dir" != "$base/store" ]; then
+          stores+=("$dir")
+        fi
+      done
+      shopt -u dotglob nullglob
+
       failed=()
       for repo in "''${repos[@]}"; do
-        echo "== $(date -Iseconds) castle backup to $repo"
-        if ! RESTIC_REPOSITORY="$repo" ${castle} backup; then
-          failed+=("$repo")
-        fi
+        for store in "''${stores[@]}"; do
+          if [ "$store" = "$base/store" ]; then
+            args=(--store "$store" backup)
+          else
+            args=(--store "$store" backup -- --tag "$(basename "$store")")
+          fi
+          echo "== $(date -Iseconds) castle backup of $store to $repo"
+          if ! RESTIC_REPOSITORY="$repo" ${castle} "''${args[@]}"; then
+            failed+=("$(basename "$store") -> $repo")
+          fi
+        done
       done
       echo "== $(date -Iseconds) done"
 
       if [ ''${#failed[@]} -gt 0 ]; then
-        /usr/bin/osascript -e "display notification \"Failed: ''${failed[*]}. See ~/Library/Logs/castle/backup.log\" with title \"castle backup failed\""
+        # The message goes in as an argument, never into the AppleScript
+        # source, so quotes in store names or repo URLs can't break it.
+        /usr/bin/osascript \
+          -e 'on run argv' \
+          -e 'display notification (item 1 of argv) with title "castle backup failed"' \
+          -e 'end run' \
+          "Failed: ''${failed[*]}. See ~/Library/Logs/castle/backup.log"
         exit 1
       fi
     '';
