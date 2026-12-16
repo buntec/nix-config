@@ -82,7 +82,6 @@
         csharp-ls
         gopls
         jdt-language-server
-        haskell-language-server
         lua-language-server
         metals
         neocmakelsp
@@ -107,10 +106,8 @@
         cmake
         coursier
         dotnet-sdk_10
-        ghc
         go
         harper
-        haskellPackages.hoogle
         jdk25
         just-lsp
         ninja
@@ -121,7 +118,6 @@
         rustup
         sbt
         scala-cli
-        stack
         taplo
         texlab
         typescript

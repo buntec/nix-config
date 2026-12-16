@@ -10,7 +10,7 @@
   programs.oodi = {
     enable = true;
     # Built from the locked oodi commit rather than the latest release.
-    package = inputs.oodi.packages.${pkgs.stdenv.hostPlatform.system}.source;
+    # package = inputs.oodi.packages.${pkgs.stdenv.hostPlatform.system}.source;
     service.enable = true;
     service.tailscale = true;
     desktop.enable = lib.mkDefault true;
