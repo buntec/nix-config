@@ -32,11 +32,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797423478,
-        "narHash": "sha256-dhTN99JgwfDB0Ga4DvuhxslUGL6tsan4Te+RYA0rvMQ=",
+        "lastModified": 1797584345,
+        "narHash": "sha256-o02QfT2ioCWXGjWOUjafYF0w3d1dXmfK0D1eTFPIcc8=",
         "owner": "buntec",
         "repo": "castle",
-        "rev": "143d6ffd797164a528ab44924610e513403a6abe",
+        "rev": "59e5badee28a7766d000aba8373274db746ec603",
         "type": "github"
       },
       "original": {
@@ -82,6 +82,31 @@
       "original": {
         "owner": "nix-community",
         "repo": "disko",
+        "type": "github"
+      }
+    },
+    "fft": {
+      "inputs": {
+        "home-manager": [
+          "home-manager"
+        ],
+        "home-manager-intel-mac": "home-manager-intel-mac",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "nixpkgs-intel-mac": "nixpkgs-intel-mac"
+      },
+      "locked": {
+        "lastModified": 1797779543,
+        "narHash": "sha256-CDT1Nb+NG5aoqKyVF+59sT0a/jP7omCHG7j3mucXcJA=",
+        "owner": "buntec",
+        "repo": "food-for-thought",
+        "rev": "830136de0af33a5295d400d1ff1a741582916f9f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "buntec",
+        "repo": "food-for-thought",
         "type": "github"
       }
     },
@@ -143,6 +168,28 @@
         "type": "github"
       }
     },
+    "home-manager-intel-mac": {
+      "inputs": {
+        "nixpkgs": [
+          "fft",
+          "nixpkgs-intel-mac"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796054176,
+        "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "release-26.05",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
     "nixos-hardware": {
       "inputs": {
         "nixpkgs": "nixpkgs"
@@ -193,6 +240,22 @@
       "original": {
         "type": "tarball",
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+      }
+    },
+    "nixpkgs-intel-mac": {
+      "locked": {
+        "lastModified": 1797624656,
+        "narHash": "sha256-mXHp2id2m4nowF9LeHb+fDXTgBiRS9SRDgd7Mbg3+EI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "ef82429495c633bdcd2021b0b42256d16ac9dffe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.05-darwin",
+        "repo": "nixpkgs",
+        "type": "github"
       }
     },
     "nixpkgs-nixos-unstable": {
@@ -251,11 +314,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797424297,
-        "narHash": "sha256-gBTGKCm4L3sDT/TsRIeTrwt+ggTURrstXnPpWVLeOVw=",
+        "lastModified": 1797782464,
+        "narHash": "sha256-S+3IPTVVL2/wQ0XLT2q1a5jpmeh6OV/zimjANGiZV6M=",
         "owner": "oodi-dev",
         "repo": "oodi",
-        "rev": "a4a3b1a64a134c79eaaf923d0196f0354a1b2f6e",
+        "rev": "b28b821084e2404465c4890b9532e481550815ea",
         "type": "github"
       },
       "original": {
@@ -269,6 +332,7 @@
         "castle": "castle",
         "darwin": "darwin",
         "disko": "disko",
+        "fft": "fft",
         "home-manager": "home-manager",
         "nixos-hardware": "nixos-hardware",
         "nixos-wsl": "nixos-wsl",
