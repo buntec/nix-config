@@ -32,11 +32,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797785815,
-        "narHash": "sha256-TUIVoYAEeNTVp9OlWXcKPlHhzJME1DrUxcvfVFf9+80=",
+        "lastModified": 1797833000,
+        "narHash": "sha256-3X1kbAcIJ1E3mSXTKw6oSQP6IaosX7rbkxAMWFKkQGs=",
         "owner": "buntec",
         "repo": "castle",
-        "rev": "a8dc6f0a71c0a6a0561c262c0cf00548a3918f43",
+        "rev": "556786a6f21d4628bb46dfda3a506bdd9523f1cf",
         "type": "github"
       },
       "original": {
@@ -97,11 +97,11 @@
         "nixpkgs-intel-mac": "nixpkgs-intel-mac"
       },
       "locked": {
-        "lastModified": 1797790137,
-        "narHash": "sha256-MCZNE1pMh4D3dE5TcKcN5095SzI63w52X4MuatZ8UT4=",
+        "lastModified": 1797832826,
+        "narHash": "sha256-fLqZCeM6TNkIwS/9Es+hsavYp+zlR+/8uz4gVbBgUo8=",
         "owner": "buntec",
         "repo": "food-for-thought",
-        "rev": "90c280e9c7bd0d90c866b47b198ebd89ab5d54ab",
+        "rev": "cbde02190a11e1947d58191788110ff6c166cc1a",
         "type": "github"
       },
       "original": {
@@ -314,11 +314,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797782464,
-        "narHash": "sha256-S+3IPTVVL2/wQ0XLT2q1a5jpmeh6OV/zimjANGiZV6M=",
+        "lastModified": 1797835287,
+        "narHash": "sha256-SqFiBhlVldjWTGZgRXiwhdS6/sg9NpyOi1REiQ04i28=",
         "owner": "oodi-dev",
         "repo": "oodi",
-        "rev": "b28b821084e2404465c4890b9532e481550815ea",
+        "rev": "ea8818d52abe5e33485754fa679871d24631c5cc",
         "type": "github"
       },
       "original": {

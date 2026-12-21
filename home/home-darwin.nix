@@ -1,5 +1,5 @@
-# HM config common to all nix-darwin machines
-{ machine, ... }:
+# HM config common to all macOS machines
+{ machine, pkgs, ... }:
 let
   isAppleSilicon = machine.system == "aarch64-darwin";
 in
@@ -7,6 +7,12 @@ in
 
   imports = [
     ./homebrew/homebrew.nix
+  ];
+
+  home.packages = with pkgs; [
+    proton-pass-cli
+    qemu
+    yt-dlp
   ];
 
   # Spotlight doesn't index symlinked app bundles; copy them instead.
