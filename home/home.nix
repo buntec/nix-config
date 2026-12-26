@@ -63,7 +63,7 @@
   home.packages =
     let
       linters = with pkgs; [
-        cmake-lint
+        # cmake-lint # broken in nixpkgs: fails pythonMetadataCheckPhase (pname mismatch)
         statix
         stylelint
         vale
